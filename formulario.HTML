@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>formelario</title>
+</head>
+<body>
+     
+     
+     <form action="index.php" method="post">
+        <p id="df">preencha seus dados abaixo</p>
+        <label for="nome">nome</label><br>
+        <input type="text" name="nome" id="nome" required><br>
+        <label for="idade">idade </label><br>
+        <input type="number" name="idade" id="idade" required><br>
+        <label for="email">email</label><br>
+        <input type="email" name="email" id="email" required><br>
+        <label for="senha">senha</label><br>
+        <input type="password" name="senha" id="senha" required><br>
+        <label for="pais">pais</label>
+        <select name="pais" id="paises">
+            <option value="brasil">brasil</option>
+            <option value="argentina">argentina</option>
+            <option value="belgica">belgica</option>
+        </select>
+        
+        <button type="submit">enviar</button>
+    </form>
+</body>
+</html>
